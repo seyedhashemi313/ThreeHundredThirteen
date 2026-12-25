@@ -32,6 +32,24 @@ The concept draws inspiration from the freedom, continuity and social possibilit
 
 The project title expresses Shia Islamic inspiration and hope associated with Imam al-Mahdi (may Allah hasten his reappearance). It is not a claim that the project reproduces the society of the Imam's era, predicts future events, identifies the actual 313 companions, or can determine who is spiritually worthy of that description.
 
+## 1.3 The problem 313 seeks to address
+
+Young people increasingly encounter digital worlds that can occupy substantial attention and shape what feels exciting, rewarding, socially valued or worth practising. Many popular experiences offer rich creativity and social connection; others place much of their dramatic emphasis on combat, domination, confrontation, status or individual accumulation. Games are diverse, their effects are not uniform, and this charter does not claim that exposure to violent content automatically causes violent behaviour. The concern is broader and more precise: **the design of a virtual world influences which behaviours it makes visible, meaningful, repeatable and rewarding.**
+
+When a world gives far more attention to defeating opponents, displaying power or accumulating status than to learning, cooperation, care, constructive work and civic responsibility, it may leave important human and social possibilities underdeveloped. Young people also need accessible, safe and age-appropriate opportunities to discover their abilities, develop practical knowledge, find mentors, collaborate across differences, contribute to others and connect their interests with the needs of their communities. These opportunities should not depend on wealth, social status, exceptional ability or a single approved life path.
+
+The challenge is therefore not simply to remove undesirable content or to tell young people to spend less time playing. It is to imagine digital experiences whose central activities and social structures make constructive aspirations engaging: worlds in which progress can mean becoming more capable, helping someone learn, caring for a household, creating something useful, solving a shared problem, maintaining a public resource or improving an institution.
+
+## 1.3.1 313 as one potential response
+
+313 explores a persistent, multiplayer, life-like social simulation as **one potential response** to this challenge—not as a proven intervention, a substitute for education or family life, or a guaranteed method of changing behaviour. Its proposed world connects personal development with the wellbeing of others. Participants could discover learning centres, libraries, workshops, teachers, mentors, practical learning resources, professions, community services, public institutions and shared projects. These are not merely decorative locations: the specification should define what people can learn there, who can support them, how access remains fair, how resources connect to real community needs and how cooperation produces meaningful shared outcomes.
+
+The experience should create multiple dignified ways to participate. A person might learn a trade, study science, teach a younger learner, care for family, build a business, maintain a shared space, support a neighbour, create art, help resolve a dispute or contribute to a public service. The world should make interdependence understandable: individual growth strengthens communities, while healthy communities create better conditions for individuals to flourish.
+
+The Shia Islamic inspiration gives this direction a moral horizon: seeking knowledge, cultivating good character, acting with justice and mercy, honouring trusts, serving Allah's creation for the sake of Allah, and living with hope and responsibility in relation to Imam al-Mahdi (may Allah hasten his reappearance). These are ethical aspirations to be approached through reliable sources and qualified scholarly review—not game-issued religious rulings, a claim to represent the society of the reappearance, or a mechanism for measuring faith, sincerity, worship or spiritual rank. Participation in religious or offline community activities must remain voluntary, safe and free from coercion.
+
+The intended bridge is from curiosity to capability, from capability to voluntary contribution, and from shared activity to stronger relationships and community resources. Whether a particular design achieves these outcomes must be evaluated through careful, consent-based research. The real world remains primary: the game must never replace family, education, worship, work, community institutions or professional support.
+
 ## 1.3 Vision
 
 A living, understandable and socially meaningful world in which people can develop their capabilities, discover different ways to contribute, cooperate across differences and build institutions that protect dignity, provide essential services and serve the common good.
