@@ -386,6 +386,11 @@
   </url>
   <url>
     <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/team-review-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/team-review-guide.html" />
   </url>
   <url>
     <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/01-project-charter.html</loc>
@@ -514,6 +519,14 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/index.html" />
     <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/index.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/index.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/team-review-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/team-review-guide.html" />
   </url>
   <url>
     <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/01-project-charter.html</loc>
@@ -645,6 +658,11 @@
   </url>
   <url>
     <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/team-review-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/team-review-guide.html" />
   </url>
   <url>
     <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/01-project-charter.html</loc>
@@ -776,6 +794,11 @@
   </url>
   <url>
     <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/team-review-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/team-review-guide.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/team-review-guide.html" />
   </url>
   <url>
     <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-ar.html</loc>
