@@ -8,6 +8,10 @@ Inspired by the freedom and persistence of open-world roleplay, 313 focuses on c
 
 > **Central idea:** Personal development and the wellbeing of society are connected. A thriving civilization is built by people who learn, cooperate, create, care and act justly.
 
+## Where the project stands today
+
+313 describes a proposed lifelike, persistent multiplayer virtual world. The work underway now is to understand the needs it should serve and specify the world responsibly—not to build or launch it. We are gathering and analysing real experiences, needs, expectations, concerns and practical lessons from young people, families, educators, researchers, scholars, community members and other relevant stakeholders. We are also studying existing digital experiences and real-world institutions. These insights will shape the requirements, systems catalogue, safeguards and design decisions. The concept remains a proposal to be examined and refined, not a proven intervention or a validated product.
+
 ## Join the community
 
 This project is being shaped in the open. You do not need to be a game developer to contribute. We welcome thoughtful participation from people interested in:
