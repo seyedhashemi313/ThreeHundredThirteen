@@ -19,6 +19,12 @@
       ar: base + "/start-here/ar.html",
       ur: base + "/start-here/ur.html"
     },
+    why313: {
+      en: base + "/why-313/en.html",
+      fa: base + "/why-313/fa.html",
+      ar: base + "/why-313/ar.html",
+      ur: base + "/why-313/ur.html"
+    },
     documentation: {
       en: base + "/requirements/en/index.html",
       fa: base + "/requirements/fa/index.html",
