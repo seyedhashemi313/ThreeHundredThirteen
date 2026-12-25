@@ -103,3 +103,20 @@
 .home-page[dir="rtl"] .problem-columns{text-align:right}
 .home-page[dir="rtl"] .solution-bridge{text-align:right}
 @media(max-width:700px){.problem-columns{grid-template-columns:1fr}.problem-section{padding-block:62px}.problem-columns article{padding:23px}.solution-bridge{padding:26px 22px}}
+
+/* Existing games as learning references and the distinct 313 direction */
+.reference-section{padding:clamp(68px,8vw,104px) clamp(22px,9vw,132px);background:#f5f1e9}
+.reference-section .section-heading{max-width:900px;margin:0 auto 34px;text-align:center}
+.reference-section .eyebrow{color:#a87937}
+.reference-section .section-heading h2{font:600 clamp(2rem,4vw,3.35rem)/1.18 var(--serif);color:var(--navy);margin:0 auto 18px;letter-spacing:-.02em}
+.reference-section .section-heading h2 span{color:#a87937}
+.reference-section .section-heading>p:last-child{max-width:760px;margin:0 auto;color:var(--muted);line-height:1.85}
+.reference-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1120px;margin:0 auto}
+.reference-grid article{padding:26px;border:1px solid #e6ddce;border-radius:16px;background:#fff}
+.reference-grid h3{font:600 1.22rem/1.4 var(--serif);color:var(--navy);margin:0 0 12px}
+.reference-grid p,.reference-note{color:var(--muted);line-height:1.85;margin:0}
+.reference-grid .reference-difference{background:var(--navy);border-color:var(--navy)}
+.reference-grid .reference-difference h3,.reference-grid .reference-difference p{color:#fff}
+.reference-note{max-width:1000px;margin:26px auto 0;padding:20px 24px;border-inline-start:3px solid #b68b4b;background:rgba(255,255,255,.72);border-radius:8px}
+[dir="rtl"] .reference-section{text-align:right}
+@media(max-width:760px){.reference-grid{grid-template-columns:1fr}.reference-section{padding:64px 22px}}
