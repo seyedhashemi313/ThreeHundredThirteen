@@ -13,6 +13,12 @@
       ar: base + "/landing/ar.html",
       ur: base + "/landing/ur.html"
     },
+    startHere: {
+      en: base + "/start-here/en.html",
+      fa: base + "/start-here/fa.html",
+      ar: base + "/start-here/ar.html",
+      ur: base + "/start-here/ur.html"
+    },
     documentation: {
       en: base + "/requirements/en/index.html",
       fa: base + "/requirements/fa/index.html",
