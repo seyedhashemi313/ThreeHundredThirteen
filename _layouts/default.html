@@ -50,14 +50,14 @@
 {% assign requirements_url = "/requirements/" | append: page.lang | append: "/index.html" %}
 {% assign why_url = "/why-313/" | append: page.lang | append: ".html" %}
 <header class="site-header">
-<div class="header-top"><a class="brand" href="{{ home_url | relative_url }}"><span class="brand-mark">313</span><span>Three Hundred Thirteen</span></a><button class="menu-toggle" type="button" aria-controls="siteMenu" aria-expanded="false" aria-label="Open navigation" data-open-label="Open navigation" data-close-label="Close navigation"><span class="menu-toggle-icon" aria-hidden="true">☰</span></button></div>
+<div class="header-top"><a class="brand" href="{{ home_url | relative_url }}"><span class="brand-mark">313</span><span>Three Hundred Thirteen</span></a><button class="menu-toggle" type="button" aria-controls="siteMenu" aria-expanded="false" aria-label="{% if page.lang == 'fa' %}باز کردن منو{% elsif page.lang == 'ar' %}فتح القائمة{% elsif page.lang == 'ur' %}مینو کھولیں{% else %}Open navigation{% endif %}" data-open-label="{% if page.lang == 'fa' %}باز کردن منو{% elsif page.lang == 'ar' %}فتح القائمة{% elsif page.lang == 'ur' %}مینو کھولیں{% else %}Open navigation{% endif %}" data-close-label="{% if page.lang == 'fa' %}بستن منو{% elsif page.lang == 'ar' %}إغلاق القائمة{% elsif page.lang == 'ur' %}مینو بند کریں{% else %}Close navigation{% endif %}"><span class="menu-toggle-icon" aria-hidden="true">☰</span></button></div>
 <div class="site-menu" id="siteMenu"><nav class="site-nav" aria-label="Main navigation">
 <a href="{{ start_url | relative_url }}">{% if page.lang == "fa" %}راهنمای آغاز{% elsif page.lang == "ar" %}ابدأ من هنا{% elsif page.lang == "ur" %}یہاں سے آغاز{% else %}Start here{% endif %}</a>
 <a href="{{ why_url | relative_url }}">{% if page.lang == "fa" %}چرا ۳۱۳؟{% elsif page.lang == "ar" %}لماذا 313؟{% elsif page.lang == "ur" %}313 کیوں؟{% else %}Why 313?{% endif %}</a>
 <a href="{{ requirements_url | relative_url }}">{% if page.lang == "fa" %}نیازمندی‌ها{% elsif page.lang == "ar" %}المتطلبات{% elsif page.lang == "ur" %}تقاضے{% else %}Requirements{% endif %}</a>
 </nav><div class="menu-divider" aria-hidden="true"></div><div class="header-tools">
-<label class="sr-only" for="languageSelect">Language</label>
-<select id="languageSelect" aria-label="Choose language">
+<label class="sr-only" for="languageSelect">{% if page.lang == "fa" %}زبان{% elsif page.lang == "ar" %}اللغة{% elsif page.lang == "ur" %}زبان{% else %}Language{% endif %}</label>
+<select id="languageSelect" aria-label="{% if page.lang == 'fa' %}انتخاب زبان{% elsif page.lang == 'ar' %}اختر اللغة{% elsif page.lang == 'ur' %}زبان منتخب کریں{% else %}Choose language{% endif %}">
 <option value="en" {% if page.lang == 'en' %}selected{% endif %}>English</option>
 <option value="fa" {% if page.lang == 'fa' %}selected{% endif %}>فارسی</option>
 <option value="ar" {% if page.lang == 'ar' %}selected{% endif %}>العربية</option>
