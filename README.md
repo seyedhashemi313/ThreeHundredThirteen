@@ -35,7 +35,7 @@ Read the contribution guide in [English](CONTRIBUTING.md), [فارسی](CONTRIBU
 
 Repository introductions: [فارسی](README-fa.html) · [English](README.md) · [العربية](README-ar.html) · [اردو](README-ur.html)
 
-All 14 core requirements chapters are now translated into Persian, Arabic and Urdu, preserving the 163 functional requirement IDs across 23 families. Human language and domain review is still required. Supporting architecture, research and governance documents are being translated separately; English remains the reference edition for those materials until their translations are complete.
+All 14 core requirements chapters are now translated into Persian, Arabic and Urdu, preserving the 163 functional requirement IDs across 23 families. Human language and domain review is still required. Core architecture, governance, safety, research, roadmap, systems and community guides are now also available in Persian, Arabic and Urdu. Official licence texts and source-code files remain in their authoritative formats.
 
 ## Guiding principles
 
