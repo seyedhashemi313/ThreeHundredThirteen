@@ -14,11 +14,8 @@ Safety is a release requirement. Any feature involving communication, identity, 
 ## Threat model
 Consider harassment, grooming, stalking, doxxing, impersonation, scams, coercion, hate, discrimination, blackmail, account takeover, payment fraud, moderator abuse, coordinated manipulation and exploitation of vulnerable players.
 
-## Player controls
-Provide immediate block, mute, report, leave and privacy controls on relevant surfaces. Reporting must not require confrontation. Explain the process without promising outcomes that cannot be guaranteed.
-
-## Moderation
-Define trained roles, severity levels, evidence handling, response targets, escalation, reviewer wellbeing, audit and appeals. Automation may triage but must not be sole authority for high-impact decisions. Restrict access to sensitive reports.
+## Player controls and moderation
+Provide immediate block, mute, report, leave and privacy controls. Reporting must not require confrontation. Explain the process without promising outcomes that cannot be guaranteed. Define trained roles, severity levels, evidence handling, response targets, escalation, reviewer wellbeing, audit and appeals. Automation may triage but must not be sole authority for high-impact decisions. Restrict access to sensitive reports.
 
 ## Age safeguarding
 Target age is undecided. Conduct legal and child-safety review for intended jurisdictions. If minors may participate, establish age-appropriate defaults, communication limits, reporting, guardian considerations where legally required and strict anti-grooming controls.
@@ -26,14 +23,8 @@ Target age is undecided. Conduct legal and child-safety review for intended juri
 ## Privacy lifecycle
 For every data element document purpose, lawful basis where applicable, collection, access, retention, deletion, processors, cross-border transfers and breach response. Do not collect precise location or offline proof. Do not sell personal data or expose private activity.
 
-## Ethical engagement
-Prohibit manipulative FOMO, streak penalties, forced daily tasks, punitive absence decay, gambling-like variable rewards and rewards based on raw hours. Provide session boundaries and natural stopping points.
+## Ethical engagement and dignity
+Prohibit manipulative FOMO, streak penalties, forced daily tasks, punitive absence decay, gambling-like variable rewards and rewards based on raw hours. Provide session boundaries and natural stopping points. Test exclusion based on gender, disability, language, socioeconomic status, family structure, culture and play style. Recognise caregiving; wealth, productivity, marriage, career and public recognition are not measures of worth.
 
-## Dignity and inclusion
-Test exclusion based on gender, disability, language, socioeconomic status, family structure, culture and play style. Recognise caregiving. Wealth, productivity, marriage, career and public recognition are not measures of worth.
-
-## Offline safeguards
-Offline suggestions are voluntary, safe, age-appropriate, accessible and adaptable. Never demand proof, photos, location, identity documents or third-party verification. Do not direct players toward unsafe encounters or actions beyond competence.
-
-## Incident response and review
-Maintain detection, containment, preservation, notification, recovery and post-incident learning procedures. High-impact features require written impact assessment, abuse-case, accessibility and privacy reviews. Unresolved material risks block release.
+## Offline safeguards and incident response
+Offline suggestions are voluntary, safe, age-appropriate, accessible and adaptable. Never demand proof, photos, location, identity documents or third-party verification. Maintain detection, containment, preservation, notification, recovery and post-incident learning procedures. High-impact features require impact, abuse-case, accessibility and privacy reviews; unresolved material risks block release.
