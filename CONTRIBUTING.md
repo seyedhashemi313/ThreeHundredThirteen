@@ -1,5 +1,7 @@
 # Contributing to Three Hundred Thirteen (313)
 
+**Read this guide in:** [English](CONTRIBUTING.md) · [فارسی](CONTRIBUTING-fa.html) · [العربية](CONTRIBUTING-ar.html) · [اردو](CONTRIBUTING-ur.html)
+
 Thank you for considering a contribution. 313 is an open, community-shaped **requirements, research and systems-architecture project**. The immediate goal is to create a coherent, complete, safe, testable and multilingual blueprint—not to implement the game.
 
 You do not need to be a programmer to contribute. Careful questions, research, translation, editing, accessibility review and subject-matter expertise are valuable.
