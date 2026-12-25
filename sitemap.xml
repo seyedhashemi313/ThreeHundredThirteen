@@ -5,13 +5,7 @@
   <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ar.html</loc></url>
   <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ur.html</loc></url>
   <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/en.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/fa.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ar.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ur.html</loc></url>
   <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/index.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/index.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/index.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/index.html</loc></url>
   <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/01-project-charter.html</loc></url>
   <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/02-civilization-systems.html</loc></url>
   <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/03-functional-requirements.html</loc></url>
@@ -19,7 +13,43 @@
   <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/11-islamic-foundations.html</loc></url>
   <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/14-requirements-traceability.html</loc></url>
   <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/15-team-review-and-approval.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/fa.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/index.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/01-project-charter.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/02-civilization-systems.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/03-functional-requirements.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/10-safety-privacy-and-ethics.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/11-islamic-foundations.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/14-requirements-traceability.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/15-team-review-and-approval.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ar.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/index.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/01-project-charter.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/02-civilization-systems.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/03-functional-requirements.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/10-safety-privacy-and-ethics.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/11-islamic-foundations.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/14-requirements-traceability.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/15-team-review-and-approval.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ur.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/index.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/01-project-charter.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/02-civilization-systems.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/03-functional-requirements.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/10-safety-privacy-and-ethics.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/11-islamic-foundations.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/14-requirements-traceability.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/15-team-review-and-approval.html</loc></url>
   <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README.html</loc></url>
   <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-fa.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-fa.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-fa.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ar.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ar.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ar.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ur.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ur.html</loc></url>
+  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ur.html</loc></url>
 </urlset>
