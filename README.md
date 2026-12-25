@@ -18,7 +18,7 @@ This project is being shaped in the open. You do not need to be a game developer
 - **Languages and accessibility:** improve English, Persian, Arabic and Urdu content, terminology, right-to-left layout and accessible communication.
 - **Writing and review:** improve clarity, consistency, testability and traceability of requirements.
 
-Start with [CONTRIBUTING.md](CONTRIBUTING.md), review the [project charter](requirements/en/01-project-charter.md), and explore the [GitHub repository](https://github.com/seyedhashemi313/ThreeHundredThirteen). Open an issue to discuss a proposal before making broad or conflicting changes.
+Read the contribution guide in [English](CONTRIBUTING.md), [فارسی](CONTRIBUTING-fa.html), [العربية](CONTRIBUTING-ar.html) or [اردو](CONTRIBUTING-ur.html), review the [project charter](requirements/en/01-project-charter.md), and explore the [GitHub repository](https://github.com/seyedhashemi313/ThreeHundredThirteen). Open an issue to discuss a proposal before making broad or conflicting changes.
 
 ## Project deliverables
 
