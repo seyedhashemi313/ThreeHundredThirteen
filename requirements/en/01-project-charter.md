@@ -34,6 +34,16 @@ The concept draws inspiration from the freedom, continuity and social possibilit
 
 The project title expresses Shia Islamic inspiration and hope associated with Imam al-Mahdi (may Allah hasten his reappearance). It is not a claim that the project reproduces the society of the Imam's era, predicts future events, identifies the actual 313 companions, or can determine who is spiritually worthy of that description.
 
+## Intended experience and spiritual aspiration
+
+313 is ultimately intended to be a **game**: a persistent, lifelike, multiplayer virtual world in which people can explore, learn, work, build relationships, establish households and communities, develop capabilities and participate in a living society. The current repository is not the playable game. It is the research, requirements and systems-architecture work that should inform what is eventually built.
+
+The project is openly inspired by the Quran and the teachings and example of the Ahlulbayt (peace be upon them). Its aspiration is to create an experience that invites people towards Allah through knowledge, love of the Ahlulbayt, good character, justice, mercy, trustworthiness, service and responsibility. It must not measure faith or spiritual worth, issue religious rulings, claim to represent the society of the reappearance, or suggest that a game replaces worship, religious education, family, the Hawza or real-world service. Religious claims and depictions require traceable sources and qualified Shia scholarly review.
+
+Existing games can be studied as references for particular design qualities—not copied wholesale or used to judge their players. Open-world roleplay experiences such as Grand Theft Auto communities can inform exploration, freedom of movement, player agency and social roleplay. Multiplayer games such as PUBG can inform shared sessions, teamwork, coordination and the appeal of a populated online environment. 313 intends to put different activities and values at the centre: learning, meaningful work, family and community life, caregiving, creativity, public services, cooperation and justice. This is a difference in design purpose, not a claim that every existing game or player is harmful.
+
+The long-term destination is the virtual world. The present phase is to gather experiences and requirements, study games and real-world institutions, consult ulama and other relevant contributors, and refine a responsible specification. Suggestions, criticism and missing requirements are welcome; consultation does not imply endorsement, and no development decision is authorised by this statement.
+
 ## The problem 313 seeks to address
 
 Young people increasingly encounter digital worlds that can occupy substantial attention and shape what feels exciting, rewarding, socially valued or worth practising. Many popular experiences offer rich creativity and social connection; others place much of their dramatic emphasis on combat, domination, confrontation, status or individual accumulation. Games are diverse, their effects are not uniform, and this charter does not claim that exposure to violent content automatically causes violent behaviour. The concern is broader and more precise: **the design of a virtual world influences which behaviours it makes visible, meaningful, repeatable and rewarding.**
