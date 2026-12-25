@@ -48,3 +48,12 @@ Treat the website's guided introduction and requirements catalogue as the visito
 - [Contribution guide](https://github.com/seyedhashemi313/ThreeHundredThirteen/blob/main/CONTRIBUTING.md)
 
 GitHub is an optional destination for contributors and technical readers. Ordinary visitors can understand and browse the project through the public website.
+
+
+## Why the project exists
+- English: https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/en.html
+- Persian: https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/fa.html
+- Arabic: https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ar.html
+- Urdu: https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ur.html
+
+These pages explain the motivation, research examples from different game genres, the proposed gap of an interconnected virtual society, the Twelver Shia ethical and spiritual direction, and the requirements and safeguards that follow. Game titles are references for selected mechanics only—not endorsements, complete role models, age recommendations or templates. GTA roleplay is not an endorsement of GTA's wider criminal setting; PUBG is not a model for 313's purpose or combat loop. The project does not claim that a game alone can save a generation, guarantee spiritual growth, recreate the society of the Imam's reappearance, or identify players as the actual 313 companions.
