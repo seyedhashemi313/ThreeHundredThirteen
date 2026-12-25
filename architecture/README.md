@@ -21,3 +21,9 @@ Domain ownership and explicit interfaces; server-authoritative validation for co
 
 ## Status
 This is a logical proposal, not an implementation specification. Deployment topology, technology choices, scale targets and cost estimates require validated prototypes.
+
+
+## Language editions
+- [فارسی](README-fa.html) — [system](system-architecture-fa.html) · [data](data-architecture-fa.html) · [security](security-architecture-fa.html) · [multilingual](multilingual-architecture-fa.html)
+- [العربية](README-ar.html) — [system](system-architecture-ar.html) · [data](data-architecture-ar.html) · [security](security-architecture-ar.html) · [multilingual](multilingual-architecture-ar.html)
+- [اردو](README-ur.html) — [system](system-architecture-ur.html) · [data](data-architecture-ur.html) · [security](security-architecture-ur.html) · [multilingual](multilingual-architecture-ur.html)
