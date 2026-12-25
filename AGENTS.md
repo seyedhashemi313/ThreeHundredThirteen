@@ -67,3 +67,12 @@ Keep page titles, descriptions, semantic headings, canonical URLs, structured da
 4. Check internal links, page paths, right-to-left rendering and navigation continuity.
 5. Preserve requirement IDs and traceability.
 6. Verify the changed files and the website build before claiming success.
+
+
+## Public explanation and game-reference policy
+- The four-language Why 313 pages are the long-form explanation of the project's motivation. The homepage should contain only a short highlight linking to the matching language page; do not turn the homepage into a manifesto.
+- Treat existing games as research references for selected mechanics, not endorsements, complete role models, age recommendations or templates. For every example, state both the lesson being investigated and its boundary or limitation. Include creative, life-simulation, community, strategy, city-building, economic, engineering, science, roleplay and multiplayer examples where useful.
+- Never frame GTA as an overall model for 313: any GTA roleplay reference is limited to open-world agency and emergent social roleplay, not its wider criminal setting or progression. Never frame PUBG as the purpose or model for 313: any reference is limited to team communication and coordination, not battle-royale combat.
+- Do not claim that games automatically make players good or bad, or that a game alone can save a generation. Discuss design incentives, context, evidence, user agency and safeguards without shaming players.
+- Explain the Twelver Shia inspiration respectfully and precisely. Do not label particular games or players as agents of Satan. Do not invent hadith, overstate religious evidence, claim to recreate the society of the Imam's reappearance, identify players as the actual 313 companions, or score faith, worship, sincerity, taqwa, sin or spiritual worth. Religious content requires exact sourcing and qualified Shia scholarly review.
+- Every major Why 313 section should translate its argument into a concrete system requirement and link to the relevant requirements chapter. Keep the project's current status clear: research, consultation, requirements and architecture documentation—not game implementation.
