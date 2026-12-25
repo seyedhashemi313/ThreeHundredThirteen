@@ -1,59 +1,1068 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ar.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ur.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/en.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/fa.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ar.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ur.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/en.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/index.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/01-project-charter.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/02-civilization-systems.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/03-functional-requirements.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/10-safety-privacy-and-ethics.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/11-islamic-foundations.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/14-requirements-traceability.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/15-team-review-and-approval.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/fa.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/index.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/01-project-charter.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/02-civilization-systems.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/03-functional-requirements.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/10-safety-privacy-and-ethics.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/11-islamic-foundations.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/14-requirements-traceability.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/15-team-review-and-approval.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ar.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/index.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/01-project-charter.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/02-civilization-systems.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/03-functional-requirements.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/10-safety-privacy-and-ethics.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/11-islamic-foundations.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/14-requirements-traceability.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/15-team-review-and-approval.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ur.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/index.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/01-project-charter.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/02-civilization-systems.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/03-functional-requirements.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/10-safety-privacy-and-ethics.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/11-islamic-foundations.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/14-requirements-traceability.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/15-team-review-and-approval.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-fa.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-fa.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-fa.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ar.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ar.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ar.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ur.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ur.html</loc></url>
-  <url><loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ur.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/data-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/multilingual-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/security-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/system-architecture-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/community/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/governance/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/01-project-charter.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/02-civilization-systems.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/03-functional-requirements.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/04-non-functional-requirements.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/05-user-experience.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/06-gameplay-and-simulation.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/07-economy-and-accounting.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/08-governance-and-justice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/09-education-and-development.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/10-safety-privacy-and-ethics.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/11-islamic-foundations.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/12-real-world-impact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/13-priorities-and-roadmap.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/14-requirements-traceability.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/15-team-review-and-approval.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/index.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/index.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/team-review-guide.html</loc>
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/01-project-charter.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/02-civilization-systems.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/03-functional-requirements.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/04-non-functional-requirements.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/05-user-experience.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/06-gameplay-and-simulation.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/07-economy-and-accounting.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/08-governance-and-justice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/09-education-and-development.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/10-safety-privacy-and-ethics.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/11-islamic-foundations.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/12-real-world-impact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/13-priorities-and-roadmap.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/14-requirements-traceability.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/15-team-review-and-approval.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/index.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/index.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/01-project-charter.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/02-civilization-systems.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/03-functional-requirements.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/04-non-functional-requirements.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/05-user-experience.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/06-gameplay-and-simulation.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/07-economy-and-accounting.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/08-governance-and-justice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/09-education-and-development.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/10-safety-privacy-and-ethics.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/11-islamic-foundations.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/12-real-world-impact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/13-priorities-and-roadmap.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/14-requirements-traceability.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/15-team-review-and-approval.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/index.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/index.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/team-review-guide.html</loc>
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/01-project-charter.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/01-project-charter.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/02-civilization-systems.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/02-civilization-systems.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/03-functional-requirements.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/03-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/04-non-functional-requirements.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/04-non-functional-requirements.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/05-user-experience.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/05-user-experience.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/06-gameplay-and-simulation.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/06-gameplay-and-simulation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/07-economy-and-accounting.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/07-economy-and-accounting.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/08-governance-and-justice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/08-governance-and-justice.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/09-education-and-development.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/09-education-and-development.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/10-safety-privacy-and-ethics.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/10-safety-privacy-and-ethics.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/11-islamic-foundations.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/11-islamic-foundations.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/12-real-world-impact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/12-real-world-impact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/13-priorities-and-roadmap.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/13-priorities-and-roadmap.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/14-requirements-traceability.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/14-requirements-traceability.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/15-team-review-and-approval.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/15-team-review-and-approval.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/index.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/index.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/team-review-guide.html</loc>
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/real-world-impact/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/religious-sources/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation-protocol-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/roadmap/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/safety/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/en.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/en.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/en.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/en.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/systems/README-ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/en.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/en.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/en.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
+  <url>
+    <loc>https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/en.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ar.html" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/why-313/ur.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html" />
+  </url>
 </urlset>
