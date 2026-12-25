@@ -12,6 +12,23 @@ Inspired by the freedom and persistence of open-world roleplay, 313 focuses on c
 
 313 describes a proposed lifelike, persistent multiplayer virtual world. The work underway now is to understand the needs it should serve and specify the world responsibly—not to build or launch it. We are gathering and analysing real experiences, needs, expectations, concerns and practical lessons from young people, families, educators, researchers, scholars, community members and other relevant stakeholders. We are also studying existing digital experiences and real-world institutions. These insights will shape the requirements, systems catalogue, safeguards and design decisions. The concept remains a proposal to be examined and refined, not a proven intervention or a validated product.
 
+
+## The intended experience and its spiritual direction
+
+313 is ultimately intended to be a **game: a lifelike, persistent, multiplayer virtual world** in which people can explore, learn, work, build relationships, form households and communities, develop capabilities, and take part in the life of a simulated society. This repository defines the requirements and systems for that intended experience; it is not merely a general discussion of social ideals.
+
+The project's deeper aspiration is to make this experience an invitation towards Allah and the Ahlulbayt (peace be upon them), through knowledge, love, good character, justice, mercy, trustworthiness, service and responsibility. This is an aspiration for the experience's direction—not a claim that playing a game guarantees spiritual growth. Faith, sincerity, worship and spiritual worth must never be scored, ranked or judged by the game. Religious content and claims require traceable sources and qualified Shia scholarly review.
+
+## Learning from existing games
+
+Games such as Grand Theft Auto (GTA) and PUBG can be discussed as reference points for particular design qualities, not as targets for ridicule or blanket condemnation. Open-world games can offer lessons about exploration, freedom of movement, persistent places and roleplay; multiplayer games can offer lessons about shared experiences, teamwork, competition and social interaction. These strengths can be studied without adopting every activity, incentive or theme used by those games.
+
+313 seeks a different centre of gravity: learning, meaningful work, family and community life, caregiving, creativity, enterprise, public services, cooperation, justice and service. The question is not simply which existing games to copy or reject, but what their experiences teach us—and what a virtual world guided by 313's purpose should do differently.
+
+## How the vision will be shaped
+
+We welcome requirements, criticism, practical experience and informed proposals from players, young people, parents and caregivers, educators, researchers, game and virtual-world designers, community organisations, accessibility and safeguarding specialists, and qualified Shia scholars (ulama). Contributions should help identify needs, missing systems, risks, ethical questions and requirements that can be reviewed and traced. Consultation is not a claim of endorsement, and no individual contributor is expected to speak for an entire community.
+
 ## Join the community
 
 This project is being shaped in the open. You do not need to be a game developer to contribute. We welcome thoughtful participation from people interested in:
