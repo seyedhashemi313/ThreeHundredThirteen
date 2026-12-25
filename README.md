@@ -20,6 +20,13 @@ This project is being shaped in the open. You do not need to be a game developer
 
 Read the contribution guide in [English](CONTRIBUTING.md), [فارسی](CONTRIBUTING-fa.html), [العربية](CONTRIBUTING-ar.html) or [اردو](CONTRIBUTING-ur.html), review the [project charter](requirements/en/01-project-charter.md), and explore the [GitHub repository](https://github.com/seyedhashemi313/ThreeHundredThirteen). Open an issue to discuss a proposal before making broad or conflicting changes.
 
+
+## The challenge and the opportunity
+
+Young people spend meaningful time in digital worlds, but virtual environments differ in the behaviours and relationships they foreground and reward. 313 asks whether a compelling multiplayer world can make learning, cooperation, care, creativity, responsibility and service as discoverable and engaging as competition. It explores a constructive life-simulation as one potential response—not as a proven behavioural intervention and not on the assumption that all games or players are alike. Its proposed world connects learning centres, libraries, workshops, mentors, practical resources, community services and shared projects with opportunities for personal development and collective wellbeing.
+
+The ethical inspiration is Shia Islamic: seeking knowledge, justice, mercy, good character and service to Allah's creation, with hope associated with Imam al-Mahdi (may Allah hasten his reappearance). This does not turn the experience into a religious test, assign spiritual scores or claim to represent the society of the reappearance. Participation and any real-world activity remain voluntary, safe and non-coercive.
+
 ## Project deliverables
 
 1. **Project blueprint** — vision, principles, civilization systems, functional and non-functional requirements, simulation, economy, governance, education, safety and architecture.
