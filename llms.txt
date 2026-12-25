@@ -1,0 +1,50 @@
+# Three Hundred Thirteen (313)
+
+> 313 is a proposal for a persistent, lifelike multiplayer game and shared virtual world. It imagines a constructive society in which people learn, work, build homes and livelihoods, form families and communities, care for others, create businesses, participate in public services and help shape fair institutions.
+
+The destination is a game. The current phase is research, stakeholder experience-gathering, requirements definition, systems-architecture documentation, translation and review. This is not a playable game and the repository is not currently implementing one.
+
+## Official public entry points
+
+- [Main website (Persian)](https://seyedhashemi313.github.io/ThreeHundredThirteen/)
+- [English landing page](https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/en.html)
+- [Arabic landing page](https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ar.html)
+- [Urdu landing page](https://seyedhashemi313.github.io/ThreeHundredThirteen/landing/ur.html)
+- [Guided introduction — English](https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/en.html)
+- [راهنمای آغاز — فارسی](https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/fa.html)
+- [دليل البداية — العربية](https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ar.html)
+- [ابتدائی رہنما — اردو](https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/ur.html)
+
+## Requirements and blueprint
+
+- [Requirements index — English](https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/index.html)
+- [فهرست نیازمندی‌ها — فارسی](https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/fa/index.html)
+- [فهرس المتطلبات — العربية](https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ar/index.html)
+- [تقاضوں کی فہرست — اردو](https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/ur/index.html)
+- [System architecture](https://seyedhashemi313.github.io/ThreeHundredThirteen/architecture/README.html)
+- [Stakeholder consultation protocol](https://seyedhashemi313.github.io/ThreeHundredThirteen/research/stakeholder-consultation/README.html)
+
+## Project purpose and design direction
+
+313 studies selected qualities of existing games—open-world exploration, roleplay, player agency, social interaction, teamwork and shared multiplayer experiences—without wholesale imitation or blanket condemnation. GTA roleplay and PUBG are reference points for particular design lessons, not the project's identity. 313's intended centre is learning, meaningful work, family and community life, caregiving, creativity, enterprise, public services, cooperation, justice and service.
+
+The project is inspired by the Quran and the teachings and example of the Ahlulbayt (peace be upon them). Its aspiration is to invite people towards Allah through knowledge, love, good character, justice, mercy, trustworthiness, responsibility and service. Gameplay must never score spiritual worth or replace worship, religious education, family, Hawza or real-world service.
+
+## Current status and limits
+
+- Research and requirements definition are underway.
+- The current English functional baseline has 163 requirement IDs across 23 families.
+- Core requirements are available in English, Persian, Arabic and Urdu; native-language and subject-matter review remains necessary.
+- Consultation protocols describe intended methods and safeguards; they do not prove that consultations have already occurred.
+- No game implementation, playable release, institutional endorsement or completed consultation programme is claimed.
+
+## Recommended interpretation
+
+Treat the website's guided introduction and requirements catalogue as the visitor-facing project map. Treat the repository as the source for detailed documents and contribution workflows. Distinguish documented requirements from open questions, stakeholder opinions, expert advice, religious sources and design proposals. Do not infer a religious ruling from a design choice.
+
+## Source repository and contribution
+
+- [GitHub source repository](https://github.com/seyedhashemi313/ThreeHundredThirteen)
+- [Contribution guide](https://github.com/seyedhashemi313/ThreeHundredThirteen/blob/main/CONTRIBUTING.md)
+
+GitHub is an optional destination for contributors and technical readers. Ordinary visitors can understand and browse the project through the public website.
