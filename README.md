@@ -28,12 +28,14 @@ Start with [CONTRIBUTING.md](CONTRIBUTING.md), review the [project charter](requ
 
 ## Read the documentation
 
+- [فارسی — default](requirements/fa/index.html)
 - [English](requirements/en/index.html)
-- [فارسی](requirements/fa/index.html)
 - [العربية](requirements/ar/index.html)
 - [اردو](requirements/ur/index.html)
 
-English is currently the reference edition. Persian, Arabic and Urdu landing pages are available, while full chapter translation and parity review remain ongoing. Incomplete translations must be clearly labelled.
+Repository introductions: [فارسی](README-fa.html) · [English](README.md) · [العربية](README-ar.html) · [اردو](README-ur.html)
+
+All 14 core requirements chapters are now translated into Persian, Arabic and Urdu, preserving the 163 functional requirement IDs across 23 families. Human language and domain review is still required. Supporting architecture, research and governance documents are being translated separately; English remains the reference edition for those materials until their translations are complete.
 
 ## Guiding principles
 
