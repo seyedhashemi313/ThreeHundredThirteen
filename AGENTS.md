@@ -1,0 +1,69 @@
+# Guidance for AI and automated contributors
+
+## Project identity
+
+Three Hundred Thirteen (313) is a proposal for a **persistent, lifelike, multiplayer game and shared virtual world**. The intended experience is a constructive life-simulation and civilization-building world in which people explore, learn, work, build homes and livelihoods, form families and communities, care for others, create businesses, participate in public services, and help shape fair institutions.
+
+The destination is a game. The current repository phase is **research, requirements definition, systems architecture documentation, translation, traceability and review**. Do not treat this repository as a request to implement the game, choose an engine, build a prototype, deploy a playable product or make launch decisions.
+
+## Start with the public project map
+
+- Public website: https://seyedhashemi313.github.io/ThreeHundredThirteen/
+- Guided introduction (English): https://seyedhashemi313.github.io/ThreeHundredThirteen/start-here/en.html
+- Requirements index (English): https://seyedhashemi313.github.io/ThreeHundredThirteen/requirements/en/index.html
+- Repository overview: [README.md](README.md)
+- Functional requirements baseline: [requirements/en/03-functional-requirements.md](requirements/en/03-functional-requirements.md)
+- Consultation protocol: [research/stakeholder-consultation/README.md](research/stakeholder-consultation/README.md)
+
+## Product direction
+
+Study selected strengths of existing experiences—such as open-world exploration, roleplay, player agency, social interaction, teamwork and shared multiplayer experiences—without copying every mechanic or judging their players. GTA roleplay and PUBG are reference points for specific design lessons, not the project's identity.
+
+The proposed world's centre of gravity is learning, meaningful work, family and community life, caregiving, creativity, enterprise, public services, cooperation, justice and service.
+
+The deeper aspiration is to invite people towards Allah and the Ahlulbayt (peace be upon them) through knowledge, love, good character, justice, mercy, trustworthiness, responsibility and service. Do not claim that gameplay guarantees spiritual growth. Never score or rank faith, sincerity, worship, sin or spiritual worth. Do not claim to represent the society of the reappearance or certify anyone as one of the actual 313 companions.
+
+## Scope and safeguards
+
+- Preserve human dignity, equal worth, choice, consent, accessibility, privacy and safety.
+- Do not introduce coercive religious or offline tasks, proof of offline activity, spiritual leaderboards, streak penalties, FOMO or rewards for raw hours.
+- Do not equate wealth, career, marriage, ability, visibility or virtual achievements with human worth.
+- No pay-to-win advantages, loot boxes, gambling mechanics, or purchase of justice, public office or essential services.
+- Protect minors and vulnerable people. Do not conduct direct research with minors without an approved age-appropriate safeguarding and research process.
+- Religious material must distinguish Quran, hadith reports, tafsir, scholarly interpretation, contemporary rulings, community practice and fictional design. Do not invent narrations or present a design proposal as a religious ruling.
+- Consultation is not endorsement. Never claim a consultation, approval, validation or institutional endorsement occurred unless the repository contains an accurate record.
+
+## Multilingual requirements
+
+English, Persian/Farsi, Arabic and Urdu are first-class languages:
+- English: `en`, left-to-right
+- Persian: `fa`, right-to-left
+- Arabic: `ar`, right-to-left
+- Urdu: `ur`, right-to-left
+
+When changing visitor-facing content, navigation, requirements or project guidance, update all four language versions. Write naturally in each language rather than translating English word-for-word. Preserve requirement IDs and acceptance-criteria traceability across translations.
+
+## Requirements quality
+
+Requirements should be specific, testable and traceable. Preserve existing identifiers, priorities and acceptance criteria unless the task explicitly asks to revise them. Distinguish:
+- religious obligations or rulings supported by qualified scholarship;
+- expert advice or evidence-based findings;
+- stakeholder experiences and preferences;
+- project design proposals and assumptions.
+
+Record unresolved decisions as open questions rather than silently inventing answers.
+
+## Website and discoverability
+
+The website is the normal entry point for visitors. Keep the guided start page, requirements index, language switching, breadcrumbs and navigation working. GitHub should be presented as an optional destination for source-code readers and contributors, not as the primary route for ordinary visitors.
+
+Keep page titles, descriptions, semantic headings, canonical URLs, structured data and the root `llms.txt` aligned with the actual project scope and status. Never describe the game as playable or launched.
+
+## Before completing a change
+
+1. Inspect the existing files and relevant requirement dependencies.
+2. Keep the change within the current documentation/research scope.
+3. Update all affected language versions.
+4. Check internal links, page paths, right-to-left rendering and navigation continuity.
+5. Preserve requirement IDs and traceability.
+6. Verify the changed files and the website build before claiming success.
