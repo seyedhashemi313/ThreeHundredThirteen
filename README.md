@@ -40,6 +40,10 @@ Existing games are references from which to learn selected qualities, not templa
 
 We are currently gathering experiences and requirements, studying games and real-world institutions, and consulting ulama, educators, families, young people, researchers and other relevant contributors. We welcome ideas, criticisms and missing requirements. Consultation does not imply endorsement; the concept remains to be examined, and no game implementation decisions have been made.
 
+## Stakeholder consultation
+
+The [stakeholder experience and consultation protocol](research/stakeholder-consultation/README.md) explains how 313 intends to listen to players, young people, families, educators, ulama, researchers, practitioners and critics responsibly. Read it in [فارسی](research/stakeholder-consultation/README-fa.md), [العربية](research/stakeholder-consultation/README-ar.md) or [اردو](research/stakeholder-consultation/README-ur.md). It distinguishes lived experience, expert judgement, published evidence, religious sources, assumptions and design proposals; sets privacy and safeguarding boundaries; and explains how consultation can inform traceable requirements without implying endorsement.
+
 ## Join the community
 
 This project is being shaped in the open. You do not need to be a game developer to contribute. We welcome thoughtful participation from people interested in:
