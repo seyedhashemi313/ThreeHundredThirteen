@@ -29,6 +29,17 @@ Games such as Grand Theft Auto (GTA) and PUBG can be discussed as reference poin
 
 We welcome requirements, criticism, practical experience and informed proposals from players, young people, parents and caregivers, educators, researchers, game and virtual-world designers, community organisations, accessibility and safeguarding specialists, and qualified Shia scholars (ulama). Contributions should help identify needs, missing systems, risks, ethical questions and requirements that can be reviewed and traced. Consultation is not a claim of endorsement, and no individual contributor is expected to speak for an entire community.
 
+
+## The intended game and its inspiration
+
+313 is ultimately intended to become a **persistent, lifelike multiplayer game and virtual world**—not simply a set of essays about society. Players should be able to explore, learn, work, form relationships, build households and communities, develop capabilities and take part in a living civilization. The current repository is the research, requirements and systems-architecture workspace for defining that experience before development begins.
+
+The project is openly inspired by the Quran and the teachings and example of the Ahlulbayt (peace be upon them). Its deeper aspiration is to invite people towards Allah through knowledge, love of the Ahlulbayt, good character, justice, mercy, trustworthiness, service and responsibility. It must never score faith or spiritual worth, issue religious rulings, or present gameplay as a replacement for worship, religious education, family, the Hawza or real-world service. Religious claims and depictions require reliable sources and qualified Shia scholarly review.
+
+Existing games are references from which to learn selected qualities, not templates to copy or grounds for judging players. Open-world roleplay experiences, including Grand Theft Auto roleplay communities, can help us study exploration, player freedom, agency and social interaction. Multiplayer experiences such as PUBG can help us study shared play, teamwork, coordination and the appeal of an active online world. 313 seeks a different centre of gravity: education, meaningful work, family and community life, care, creativity, public services, cooperation and justice. This is a difference in design purpose, not a claim that all existing games or players are harmful.
+
+We are currently gathering experiences and requirements, studying games and real-world institutions, and consulting ulama, educators, families, young people, researchers and other relevant contributors. We welcome ideas, criticisms and missing requirements. Consultation does not imply endorsement; the concept remains to be examined, and no game implementation decisions have been made.
+
 ## Join the community
 
 This project is being shaped in the open. You do not need to be a game developer to contribute. We welcome thoughtful participation from people interested in:
