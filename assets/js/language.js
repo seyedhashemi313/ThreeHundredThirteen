@@ -1,1 +1,29 @@
-(function(){ "use strict"; const el=document.getElementById("languageSelect"); if(!el)return; const allowed=new Set(["en","fa","ar","ur"]); el.addEventListener("change",function(){const lang=el.value;if(!allowed.has(lang))return;window.location.href="/ThreeHundredThirteen/requirements/"+lang+"/index.html";});})();
+(function () {
+  "use strict";
+  const selector = document.getElementById("languageSelect");
+  if (!selector) return;
+  const allowed = new Set(["en", "fa", "ar", "ur"]);
+  const body = document.body;
+  const base = (body.dataset.baseUrl || "/ThreeHundredThirteen").replace(/\/$/, "");
+  const pageType = body.dataset.pageType || "documentation";
+  const destinations = {
+    landing: {
+      en: base + "/landing/en.html",
+      fa: base + "/",
+      ar: base + "/landing/ar.html",
+      ur: base + "/landing/ur.html"
+    },
+    documentation: {
+      en: base + "/requirements/en/index.html",
+      fa: base + "/requirements/fa/index.html",
+      ar: base + "/requirements/ar/index.html",
+      ur: base + "/requirements/ur/index.html"
+    }
+  };
+  selector.addEventListener("change", function () {
+    const language = selector.value;
+    if (!allowed.has(language)) return;
+    const route = destinations[pageType] || destinations.documentation;
+    window.location.assign(route[language]);
+  });
+})();
