@@ -13,12 +13,13 @@
 {% assign has_language_alternates = false %}
 {% if page.url contains '/requirements/' or page.url contains '/start-here/' or page.url contains '/why-313/' %}
   {% assign has_language_alternates = true %}
-  {% if page.url contains '/requirements/en/' %}{% assign alt_fa = page.url | replace: '/en/', '/fa/' %}{% assign alt_ar = page.url | replace: '/en/', '/ar/' %}{% assign alt_ur = page.url | replace: '/en/', '/ur/' %}
-  {% elsif page.url contains '/requirements/fa/' %}{% assign alt_fa = page.url %}{% assign alt_ar = page.url | replace: '/fa/', '/ar/' %}{% assign alt_ur = page.url | replace: '/fa/', '/ur/' %}
-  {% elsif page.url contains '/requirements/ar/' %}{% assign alt_fa = page.url | replace: '/ar/', '/fa/' %}{% assign alt_ar = page.url %}{% assign alt_ur = page.url | replace: '/ar/', '/ur/' %}
-  {% elsif page.url contains '/requirements/ur/' %}{% assign alt_fa = page.url | replace: '/ur/', '/fa/' %}{% assign alt_ar = page.url | replace: '/ur/', '/ar/' %}{% assign alt_ur = page.url %}
+  {% if page.url contains '/requirements/en/' %}{% assign alt_base = page.url %}{% assign alt_fa = page.url | replace: '/en/', '/fa/' %}{% assign alt_ar = page.url | replace: '/en/', '/ar/' %}{% assign alt_ur = page.url | replace: '/en/', '/ur/' %}
+  {% elsif page.url contains '/requirements/fa/' %}{% assign alt_base = page.url | replace: '/fa/', '/en/' %}{% assign alt_fa = page.url %}{% assign alt_ar = page.url | replace: '/fa/', '/ar/' %}{% assign alt_ur = page.url | replace: '/fa/', '/ur/' %}
+  {% elsif page.url contains '/requirements/ar/' %}{% assign alt_base = page.url | replace: '/ar/', '/en/' %}{% assign alt_fa = page.url | replace: '/ar/', '/fa/' %}{% assign alt_ar = page.url %}{% assign alt_ur = page.url | replace: '/ar/', '/ur/' %}
+  {% elsif page.url contains '/requirements/ur/' %}{% assign alt_base = page.url | replace: '/ur/', '/en/' %}{% assign alt_fa = page.url | replace: '/ur/', '/fa/' %}{% assign alt_ar = page.url | replace: '/ur/', '/ar/' %}{% assign alt_ur = page.url %}
   {% else %}
     {% if page.url contains '/start-here/' %}{% assign route_prefix = '/start-here/' %}{% else %}{% assign route_prefix = '/why-313/' %}{% endif %}
+    {% assign alt_base = route_prefix | append: 'en.html' %}
     {% assign alt_fa = route_prefix | append: 'fa.html' %}{% assign alt_ar = route_prefix | append: 'ar.html' %}{% assign alt_ur = route_prefix | append: 'ur.html' %}
   {% endif %}
 {% elsif page.url contains '/architecture/' or page.url contains '/community/' or page.url contains '/governance/' or page.url contains '/research/' or page.url contains '/roadmap/' or page.url contains '/safety/' or page.url contains '/systems/' %}
