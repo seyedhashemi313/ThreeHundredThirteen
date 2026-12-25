@@ -76,3 +76,16 @@ Keep page titles, descriptions, semantic headings, canonical URLs, structured da
 - Do not claim that games automatically make players good or bad, or that a game alone can save a generation. Discuss design incentives, context, evidence, user agency and safeguards without shaming players.
 - Explain the Twelver Shia inspiration respectfully and precisely. Do not label particular games or players as agents of Satan. Do not invent hadith, overstate religious evidence, claim to recreate the society of the Imam's reappearance, identify players as the actual 313 companions, or score faith, worship, sincerity, taqwa, sin or spiritual worth. Religious content requires exact sourcing and qualified Shia scholarly review.
 - Every major Why 313 section should translate its argument into a concrete system requirement and link to the relevant requirements chapter. Keep the project's current status clear: research, consultation, requirements and architecture documentation—not game implementation.
+
+
+## Visual design and visual-contributor policy
+- Read [design/visual-language.md](design/visual-language.md) before creating or substantially changing website visuals.
+- Treat visuals as explanations of documented requirements, proposed concepts or explicitly unresolved questions. Label their status; never depict a proposal as an implemented feature.
+- Show 313 as one connected society: homes, education, work, care, enterprise, infrastructure, public services, culture, governance and justice should be related rather than isolated.
+- Use purposeful editorial illustrations, accessible diagrams and clear chapter tiles. Avoid decorative stock imagery, visual clutter, repeated status badges and walls of cards with no explanatory hierarchy.
+- Keep the homepage concise; the Why 313 page carries the long-form visual narrative; Start Here orients visitors; requirements indexes and chapters explain the blueprint.
+- Maintain equivalent visual structure in English, Persian, Arabic and Urdu. Use logical CSS properties and test LTR and RTL layouts.
+- Never put translatable labels into image pixels. Provide alt text for informative visuals, keyboard focus, sufficient contrast, reduced-motion support and mobile reflow.
+- Do not use religious symbols or sacred text as generic decoration. Religious imagery and claims require careful context and qualified review.
+- Before claiming the visual update is complete, verify the stylesheet URL and cache version, inspect the built page output, test all four languages at desktop and mobile widths, and confirm the deployment succeeded.
+- A visual redesign does not authorise game implementation or change the project's documentation-first phase.
