@@ -7,8 +7,9 @@
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body data-page-type="documentation" data-base-url="{{ site.baseurl }}">
+{% if page.lang == "fa" %}{% assign home_url = "/" %}{% else %}{% assign home_url = "/landing/" | append: page.lang | append: ".html" %}{% endif %}
 <header class="site-header">
-<a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">313</span><span>Three Hundred Thirteen</span></a>
+<a class="brand" href="{{ home_url | relative_url }}"><span class="brand-mark">313</span><span>Three Hundred Thirteen</span></a>
 <div class="header-tools">
 <a class="header-github" href="{{ '/' | relative_url }}">Home</a>
 <label class="sr-only" for="languageSelect">Language</label>
@@ -20,7 +21,7 @@
 </select>
 </div></header>
 <main class="document-shell">
-<nav class="breadcrumbs"><a href="{{ '/' | relative_url }}">313</a><span>›</span><a href="{{ '/requirements/' | append: page.lang | append: '/index.html' | relative_url }}">{{ page.language_name | default: 'Documentation' }}</a></nav>
+<nav class="breadcrumbs"><a href="{{ home_url | relative_url }}">313</a><span>›</span><a href="{{ '/requirements/' | append: page.lang | append: '/index.html' | relative_url }}">{{ page.language_name | default: 'Documentation' }}</a></nav>
 <article class="prose">{{ content }}</article>
 </main>
 <footer class="site-footer"><span>Three Hundred Thirteen (313)</span><a href="https://github.com/seyedhashemi313/ThreeHundredThirteen">Source repository</a></footer>
