@@ -1,3 +1,13 @@
+---
+layout: default
+title: Stakeholder experience-gathering and consultation protocol
+lang: en
+dir: ltr
+language_name: English
+description: Proposed research protocol for gathering stakeholder experience and expert perspectives for the 313 multiplayer game and virtual-world requirements.
+permalink: /research/stakeholder-consultation-protocol.html
+---
+
 # Stakeholder Experience-Gathering and Consultation Protocol
 
 **Status:** Proposed research protocol for review. It is not evidence of completed consultation, formal ethics approval, or endorsement by any stakeholder.
