@@ -9,6 +9,35 @@
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
 <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
+{% assign alt_base = page.url %}
+{% assign has_language_alternates = false %}
+{% if page.url contains '/requirements/' or page.url contains '/start-here/' or page.url contains '/why-313/' %}
+  {% assign has_language_alternates = true %}
+  {% if page.url contains '/requirements/en/' %}{% assign alt_fa = page.url | replace: '/en/', '/fa/' %}{% assign alt_ar = page.url | replace: '/en/', '/ar/' %}{% assign alt_ur = page.url | replace: '/en/', '/ur/' %}
+  {% elsif page.url contains '/requirements/fa/' %}{% assign alt_fa = page.url %}{% assign alt_ar = page.url | replace: '/fa/', '/ar/' %}{% assign alt_ur = page.url | replace: '/fa/', '/ur/' %}
+  {% elsif page.url contains '/requirements/ar/' %}{% assign alt_fa = page.url | replace: '/ar/', '/fa/' %}{% assign alt_ar = page.url %}{% assign alt_ur = page.url | replace: '/ar/', '/ur/' %}
+  {% elsif page.url contains '/requirements/ur/' %}{% assign alt_fa = page.url | replace: '/ur/', '/fa/' %}{% assign alt_ar = page.url | replace: '/ur/', '/ar/' %}{% assign alt_ur = page.url %}
+  {% else %}
+    {% if page.url contains '/start-here/' %}{% assign route_prefix = '/start-here/' %}{% else %}{% assign route_prefix = '/why-313/' %}{% endif %}
+    {% assign alt_fa = route_prefix | append: 'fa.html' %}{% assign alt_ar = route_prefix | append: 'ar.html' %}{% assign alt_ur = route_prefix | append: 'ur.html' %}
+  {% endif %}
+{% elsif page.url contains '/architecture/' or page.url contains '/community/' or page.url contains '/governance/' or page.url contains '/research/' or page.url contains '/roadmap/' or page.url contains '/safety/' or page.url contains '/systems/' %}
+  {% if page.url contains '-ar.html' %}{% assign alt_base = page.url | replace: '-ar.html', '.html' %}
+  {% elsif page.url contains '-fa.html' %}{% assign alt_base = page.url | replace: '-fa.html', '.html' %}
+  {% elsif page.url contains '-ur.html' %}{% assign alt_base = page.url | replace: '-ur.html', '.html' %}
+  {% endif %}
+  {% assign has_language_alternates = true %}
+  {% assign alt_fa = alt_base | replace: '.html', '-fa.html' %}
+  {% assign alt_ar = alt_base | replace: '.html', '-ar.html' %}
+  {% assign alt_ur = alt_base | replace: '.html', '-ur.html' %}
+{% endif %}
+{% if has_language_alternates %}
+<link rel="alternate" hreflang="en" href="{{ alt_base | absolute_url }}">
+<link rel="alternate" hreflang="fa" href="{{ alt_fa | absolute_url }}">
+<link rel="alternate" hreflang="ar" href="{{ alt_ar | absolute_url }}">
+<link rel="alternate" hreflang="ur" href="{{ alt_ur | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ alt_base | absolute_url }}">
+{% endif %}
 <title>{{ page.title | default: site.title | escape }} · 313</title>
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=20261225-3">
 {% if page.url contains '/why-313/' %}<link rel="stylesheet" href="{{ '/assets/css/why-313.css' | relative_url }}?v=20261225-1">{% endif %}
