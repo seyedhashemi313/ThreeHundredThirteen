@@ -59,6 +59,8 @@ Young people spend meaningful time in digital worlds, but virtual environments d
 
 The ethical inspiration is Shia Islamic: seeking knowledge, justice, mercy, good character and service to Allah's creation, with hope associated with Imam al-Mahdi (may Allah hasten his reappearance). This does not turn the experience into a religious test, assign spiritual scores or claim to represent the society of the reappearance. Participation and any real-world activity remain voluntary, safe and non-coercive.
 
+The consultation approach is documented in the [Stakeholder Experience-Gathering and Consultation Protocol](research/stakeholder-consultation-protocol.md), also available in [فارسی](research/stakeholder-consultation-protocol-fa.md), [العربية](research/stakeholder-consultation-protocol-ar.md) and [اردو](research/stakeholder-consultation-protocol-ur.md). It sets out voluntary participation, privacy, age-appropriate safeguarding, qualified religious review and traceability from feedback to requirements. It does not authorise data collection or claim that consultations have already taken place.
+
 ## Project deliverables
 
 1. **Project blueprint** — vision, principles, civilization systems, functional and non-functional requirements, simulation, economy, governance, education, safety and architecture.
