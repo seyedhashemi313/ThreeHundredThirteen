@@ -1,0 +1,13 @@
+title: Three Hundred Thirteen (313)
+description: Build Yourself. Build Society. Prepare for Justice.
+url: "https://seyedhashemi313.github.io"
+baseurl: "/ThreeHundredThirteen"
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins: []
+exclude:
+  - CONTRIBUTING.md
+  - LICENSE
+  - "*.py"
