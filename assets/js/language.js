@@ -1,6 +1,36 @@
 (function () {
   "use strict";
   const selector = document.getElementById("languageSelect");
+  const menuToggle = document.querySelector(".menu-toggle");
+  const menu = document.getElementById("siteMenu");
+
+  function setMenuOpen(open) {
+    if (!menuToggle || !menu) return;
+    menu.classList.toggle("is-open", open);
+    menuToggle.setAttribute("aria-expanded", String(open));
+    menuToggle.setAttribute("aria-label", open ? menuToggle.dataset.closeLabel : menuToggle.dataset.openLabel);
+    const icon = menuToggle.querySelector(".menu-toggle-icon");
+    if (icon) icon.textContent = open ? "×" : "☰";
+  }
+
+  if (menuToggle && menu) {
+    menuToggle.addEventListener("click", function () {
+      setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true");
+    });
+    menu.addEventListener("click", function (event) {
+      if (event.target.closest("a")) setMenuOpen(false);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        menuToggle.focus();
+      }
+    });
+    window.addEventListener("resize", function () {
+      if (window.matchMedia("(min-width: 901px)").matches) setMenuOpen(false);
+    });
+  }
+
   if (!selector) return;
   const allowed = new Set(["en", "fa", "ar", "ur"]);
   const body = document.body;
