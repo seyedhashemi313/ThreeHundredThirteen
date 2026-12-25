@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":{{ page.title | jsonify }},"description":{{ page.description | default: site.description | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"inLanguage":{{ page.lang | default: "en" | jsonify }},"isPartOf":{"@type":"WebSite","name":"Three Hundred Thirteen (313)","url":"https://seyedhashemi313.github.io/ThreeHundredThirteen/"}}</script>
 </head>
-<body data-page-type="documentation" data-base-url="{{ site.baseurl }}">
+<body data-page-type="{% if page.url contains '/start-here/' %}startHere{% else %}documentation{% endif %}" data-base-url="{{ site.baseurl }}">
 {% if page.lang == "fa" %}{% assign home_url = "/" %}{% else %}{% assign home_url = "/landing/" | append: page.lang | append: ".html" %}{% endif %}
 {% assign start_url = "/start-here/" | append: page.lang | append: ".html" %}
 {% assign requirements_url = "/requirements/" | append: page.lang | append: "/index.html" %}
