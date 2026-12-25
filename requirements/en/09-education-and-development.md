@@ -11,6 +11,12 @@ permalink: /requirements/en/09-education-and-development.html
 ## Philosophy and pathways
 Learning expands agency and capability. It should be accessible, practical and intellectually honest, with multiple pathways rather than one prestige ladder. Support literacy, numeracy, languages, science, arts, trades, digital skills, professional knowledge, civic literacy, financial literacy and ethical reasoning. Pathways may connect schools, libraries, apprenticeships, mentors and self-directed study.
 
+## Learning places and community resource hubs
+
+The proposed world should make learning and community resources discoverable through meaningful places and services, not bury them in menus. Learning centres, schools, libraries, laboratories, workshops, studios, vocational institutes, community hubs and public knowledge spaces may each offer distinct pathways. A participant should be able to explore a subject, understand what is available, meet an appropriately safeguarded teacher or mentor, practise a skill, join a cooperative project and discover related community services.
+
+Each resource should have a clear purpose, audience, access conditions, learning outcomes, responsible steward, accessibility information and content-review status. Resources may connect fictional activities to carefully selected real-world books, open educational materials, public information and optional community opportunities. External links and partnerships must be vetted; the project must not imply endorsement, accreditation or professional qualification where none exists. Learning and mentorship should be welcoming, age-appropriate, privacy-preserving and voluntary. No learner should need to disclose sensitive circumstances or prove offline participation.
+
 ## Instruction
 Each activity states objectives, prerequisites, estimated effort, materials, practice and feedback. Use examples, retrieval practice, projects and reflection. Simulated mastery is not a real-world qualification.
 
