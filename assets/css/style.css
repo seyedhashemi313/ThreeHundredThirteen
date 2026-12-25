@@ -93,7 +93,7 @@
 .problem-icon{display:grid;place-items:center;width:44px;height:44px;margin-bottom:16px;border-radius:13px;background:#f2eadd;color:#986a2e;font-size:1.35rem}
 .problem-columns h3{font:1.35rem/1.35 var(--serif);color:var(--navy);margin:0 0 10px}
 .problem-columns p{color:var(--muted);font-size:.94rem;line-height:1.85;margin:0}
-.solution-bridge{max-width:1080px;margin:0 auto;padding:clamp(28px,4vw,48px);border-radius:18px;background:#12283d;color:#e6edf2}
+.solution-bridge{max-width:1080px;margin:16px auto;padding:clamp(28px,4vw,48px);border-radius:18px;background:#12283d;color:#e6edf2}
 .solution-bridge h3{font:600 clamp(1.7rem,3vw,2.4rem)/1.2 var(--serif);color:#fff;margin:0 0 18px}
 .solution-bridge>p:not(.eyebrow){font-size:.98rem;line-height:1.95;color:#d0dbe3;margin:0 0 15px}
 .solution-bridge strong{color:#f0d7a7}
