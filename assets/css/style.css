@@ -120,3 +120,10 @@
 .reference-note{max-width:1000px;margin:26px auto 0;padding:20px 24px;border-inline-start:3px solid #b68b4b;background:rgba(255,255,255,.72);border-radius:8px}
 [dir="rtl"] .reference-section{text-align:right}
 @media(max-width:760px){.reference-grid{grid-template-columns:1fr}.reference-section{padding:64px 22px}}
+
+/* Reference-game comparison and consultation invitation on the landing pages */
+.reference-games{padding:clamp(64px,7vw,92px) clamp(22px,9vw,132px);background:#f8fafb}
+.reference-games .problem-heading{margin-bottom:30px}
+.reference-games .problem-columns{margin-bottom:24px}
+.consultation-link{text-align:center;margin:24px auto 0;font-weight:650}
+.consultation-link a{color:#8b642f;text-decoration:underline;text-underline-offset:4px}
