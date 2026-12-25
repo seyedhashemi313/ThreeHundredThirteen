@@ -2,16 +2,29 @@
 
 **Build Yourself. Build Society. Prepare for Justice.**
 
-Three Hundred Thirteen (313) is a proposed persistent, multiplayer life-simulation and civilization-building project. It explores how people can develop their abilities, contribute through meaningful work, build families and communities, and participate in fair, resilient institutions.
+Three Hundred Thirteen (313) is an open-source project defining a proposed persistent multiplayer life-simulation and civilization-building experience. It explores how people can develop their abilities, contribute through meaningful work and care, build communities, and participate in fair, resilient institutions.
 
-The project takes inspiration from the freedom and persistence of open-world roleplay while directing play toward constructive everyday life: learning, professions, caregiving, homes, businesses, public services, infrastructure, community life, governance, and justice.
+Inspired by the freedom and persistence of open-world roleplay, 313 focuses on constructive everyday life: learning, professions, caregiving, homes, businesses, public services, infrastructure, culture, governance and justice.
 
-> **Central idea:** Personal development and the wellbeing of society are connected. A thriving civilization is built by people who learn, cooperate, create, care, and act justly.
+> **Central idea:** Personal development and the wellbeing of society are connected. A thriving civilization is built by people who learn, cooperate, create, care and act justly.
+
+## Join the community
+
+This project is being shaped in the open. You do not need to be a game developer to contribute. We welcome thoughtful participation from people interested in:
+
+- **World and systems design:** identify missing institutions, workflows, dependencies and edge cases.
+- **Research and subject expertise:** education, economics, public administration, law, accessibility, safety, environment, community life and social systems.
+- **Islamic research and ethics:** provide traceable sources and help distinguish primary texts, hadith reports, tafsir, scholarly interpretation and fictional design.
+- **Languages and accessibility:** improve English, Persian, Arabic and Urdu content, terminology, right-to-left layout and accessible communication.
+- **Writing and review:** improve clarity, consistency, testability and traceability of requirements.
+
+Start with [CONTRIBUTING.md](CONTRIBUTING.md), review the [project charter](requirements/en/01-project-charter.md), and explore the [GitHub repository](https://github.com/seyedhashemi313/ThreeHundredThirteen). Open an issue to discuss a proposal before making broad or conflicting changes.
 
 ## Project deliverables
 
-1. **Project blueprint** — vision, principles, civilization systems, functional and non-functional requirements, gameplay and simulation, economy and accounting, governance and justice, education, safety, architecture, priorities, and roadmap.
-2. **Multilingual documentation website** — an accessible way to explore the blueprint in English, Persian, Arabic, and Urdu.
+1. **Project blueprint** — vision, principles, civilization systems, functional and non-functional requirements, simulation, economy, governance, education, safety and architecture.
+2. **Multilingual documentation website** — an accessible way to explore the blueprint in English, Persian, Arabic and Urdu.
+3. **Community review process** — transparent discussion, research, requirements refinement, translation and quality review.
 
 ## Read the documentation
 
@@ -20,34 +33,37 @@ The project takes inspiration from the freedom and persistence of open-world rol
 - [العربية](requirements/ar/index.html)
 - [اردو](requirements/ur/index.html)
 
+English is currently the reference edition. Persian, Arabic and Urdu landing pages are available, while full chapter translation and parity review remain ongoing. Incomplete translations must be clearly labelled.
+
 ## Guiding principles
 
-- **Human dignity:** A person's worth is not measured by wealth, status, productivity, visibility, ability, or in-game achievement.
-- **Constructive freedom:** Support meaningful choices, creativity, cooperation, and peaceful roleplay.
-- **Justice and accountability:** Make fairness, due process, transparency, and safeguards core institutional requirements.
-- **Care is contribution:** Recognize caregiving, accessibility, education, maintenance, and other essential work, including unpaid work.
-- **Voluntary real-world development:** Offline activities are optional, adaptable, safe, and non-coercive. Never require proof, photographs, location uploads, or third-party verification.
-- **Privacy and safety by design:** Minimize data collection, protect personal information, and build age-appropriate safeguards and effective moderation.
-- **No exploitative monetization:** No pay-to-win, loot boxes, gambling mechanics, or purchase of justice, public office, or essential services.
+- **Human dignity:** A person's worth is not measured by wealth, status, productivity, visibility, ability or in-world achievement.
+- **Constructive freedom:** Support meaningful choices, creativity, cooperation and peaceful roleplay.
+- **Justice and accountability:** Fairness, due process, transparency and safeguards are foundational.
+- **Care is contribution:** Recognize caregiving, accessibility, education, maintenance and other essential work, including unpaid work.
+- **Voluntary real-world development:** Offline activities are optional, adaptable, safe and non-coercive. Never require proof, photographs, location uploads or third-party verification.
+- **Privacy and safety by design:** Minimize data collection, protect personal information and define age-appropriate safeguards and effective moderation.
+- **No exploitative monetization:** No pay-to-win, loot boxes, gambling mechanics, or purchase of justice, public office or essential services.
 - **Religious care and accuracy:** Islamic inspiration is treated respectfully. Religious sources and scholarly interpretations are distinguished from fictional design decisions and require qualified review.
 
 ## Islamic inspiration and the meaning of 313
 
-The project is inspired by Shia Islamic values, including justice, service, responsibility, and hope associated with Imam al-Mahdi (may Allah hasten his reappearance). The title is an expression of inspiration, not a claim that players are, can become, or can be certified as the actual 313 companions. The project does not assign scores or rankings to faith, sincerity, worship, sin, or spiritual worth.
+The project is inspired by Shia Islamic values, including justice, service, responsibility and hope associated with Imam al-Mahdi (may Allah hasten his reappearance). The title is an expression of inspiration, not a claim that participants are, can become, or can be certified as the actual 313 companions. The project does not assign scores or rankings to faith, sincerity, worship, sin or spiritual worth.
 
-Religious claims must be grounded in traceable primary sources, assessed with appropriate source criticism, and reviewed by qualified Shia scholars. The project must not invent hadith or present fictional mechanics as religious rulings.
+Religious claims must be grounded in traceable sources, assessed with appropriate source criticism and reviewed by qualified Shia scholars. The project must not invent hadith or present fictional mechanics as religious rulings.
 
-## Current status
+## Scope and current status
 
-This repository is the evolving requirements and systems-architecture workspace. Decisions about the target age, game engine, platform, hosting, technical stack, and monetization model remain open until evaluated and documented.
+This repository is the **requirements and systems-architecture workspace**. The immediate work is to complete, audit, translate and review the documentation. It is not a game implementation repository at this stage. No game engine, software stack, hosting provider, prototype, deployment, monetisation model or release schedule has been selected.
 
-## Contributing
+## Open-source licensing
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes. Requirements should be testable where possible, clearly prioritized, and traceable to their rationale and dependencies.
+- Original website and software code: [MIT License](LICENSE).
+- Original documentation and written content: [CC BY-SA 4.0](LICENSE-DOCS.md).
+
+Third-party materials remain under their own licences and attribution terms. See the licensing files before reusing or contributing material.
 
 ## Languages
-
-The documentation is planned from the beginning in four languages:
 
 | Language | Code | Direction |
 |---|---|---|
@@ -56,4 +72,4 @@ The documentation is planned from the beginning in four languages:
 | العربية | `ar` | Right to left |
 | اردو | `ur` | Right to left |
 
-Translations should preserve meaning and terminology, not merely translate words literally. Where a translation is incomplete, the page should say so rather than imply that it is authoritative or complete.
+Translations should preserve meaning, requirement identifiers, priorities and acceptance criteria—not merely translate words literally.
