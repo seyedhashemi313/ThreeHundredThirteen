@@ -40,8 +40,8 @@
 <link rel="alternate" hreflang="x-default" href="{{ alt_base | absolute_url }}">
 {% endif %}
 <title>{{ page.title | default: site.title | escape }} · 313</title>
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=20261225-3">
-{% if page.url contains '/why-313/' %}<link rel="stylesheet" href="{{ '/assets/css/why-313.css' | relative_url }}?v=20261225-1">{% endif %}
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=20261225-4">
+{% if page.why_page %}<link rel="stylesheet" href="{{ '/assets/css/why-313.css' | relative_url }}?v=20261225-2">{% endif %}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":{{ page.title | jsonify }},"description":{{ page.description | default: site.description | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"inLanguage":{{ page.lang | default: "en" | jsonify }},"isPartOf":{"@type":"WebSite","name":"Three Hundred Thirteen (313)","url":"https://seyedhashemi313.github.io/ThreeHundredThirteen/"}}</script>
 </head>
 <body data-page-type="{% if page.url contains '/start-here/' %}startHere{% elsif page.url contains '/why-313/' %}why313{% else %}documentation{% endif %}" data-base-url="{{ site.baseurl }}">
@@ -65,9 +65,9 @@
 </select>
 </div></div>
 </header>
-<main class="document-shell{% if page.url contains '/why-313/' %} document-shell-wide{% endif %}">
+<main class="document-shell{% if page.why_page %} document-shell-wide{% endif %}">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ home_url | relative_url }}">313</a><span>›</span>{% if page.url contains '/start-here/' %}<span aria-current="page">{% if page.lang == "fa" %}راهنمای آغاز{% elsif page.lang == "ar" %}ابدأ من هنا{% elsif page.lang == "ur" %}یہاں سے آغاز{% else %}Start here{% endif %}</span>{% elsif page.url contains '/why-313/' %}<span aria-current="page">{% if page.lang == "fa" %}چرا ۳۱۳؟{% elsif page.lang == "ar" %}لماذا 313؟{% elsif page.lang == "ur" %}313 کیوں؟{% else %}Why 313?{% endif %}</span>{% else %}<a href="{{ start_url | relative_url }}">{% if page.lang == "fa" %}راهنمای آغاز{% elsif page.lang == "ar" %}ابدأ من هنا{% elsif page.lang == "ur" %}یہاں سے آغاز{% else %}Start here{% endif %}</a><span>›</span><a href="{{ requirements_url | relative_url }}">{% if page.lang == "fa" %}مستندات{% elsif page.lang == "ar" %}الوثائق{% elsif page.lang == "ur" %}دستاویزات{% else %}Documentation{% endif %}</a>{% endif %}</nav>
-{% if page.url contains '/why-313/' %}<div class="why-document">{{ content }}</div>{% else %}<article class="prose">{{ content }}</article>{% endif %}
+{% if page.why_page %}<div class="why-document">{{ content }}</div>{% else %}<article class="prose">{{ content }}</article>{% endif %}
 </main>
 <footer class="site-footer"><div><strong>Three Hundred Thirteen (313)</strong><p>{% if page.lang == "fa" %}جهانی را کشف کنید؛ زندگی بسازید؛ آینده‌ای بهتر را با هم رقم بزنید.{% elsif page.lang == "ar" %}اكتشف عالماً، وابنِ حياةً، واصنع مستقبلاً أفضل معاً.{% elsif page.lang == "ur" %}ایک دنیا دریافت کریں، زندگی سنواریں، مل کر بہتر مستقبل بنائیں۔{% else %}Explore a world. Build a life. Shape a better future—together.{% endif %}</p></div><div class="footer-links"><a href="{{ start_url | relative_url }}">{% if page.lang == "fa" %}راهنمای آغاز{% elsif page.lang == "ar" %}ابدأ من هنا{% elsif page.lang == "ur" %}یہاں سے آغاز{% else %}Start here{% endif %}</a><a href="{{ requirements_url | relative_url }}">{% if page.lang == "fa" %}نیازمندی‌ها{% elsif page.lang == "ar" %}المتطلبات{% elsif page.lang == "ur" %}تقاضے{% else %}Requirements{% endif %}</a><a href="https://github.com/seyedhashemi313/ThreeHundredThirteen" rel="external">{% if page.lang == "fa" %}گیت‌هاب · ویژهٔ مشارکت‌کنندگان{% elsif page.lang == "ar" %}GitHub · للمساهمين{% elsif page.lang == "ur" %}GitHub · صرف معاونین کے لیے{% else %}GitHub source · for contributors{% endif %} ↗</a></div></footer>
 <script src="{{ '/assets/js/language.js' | relative_url }}" defer></script>
