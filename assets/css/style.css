@@ -242,3 +242,8 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #c18
 .home-page[dir="rtl"] .why-teaser-aside{text-align:right}
 @media(max-width:850px){.why-reference-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.why-next-links{grid-template-columns:1fr}.why-teaser{grid-template-columns:1fr}}
 @media(max-width:560px){.why-reference-grid,.why-grid{grid-template-columns:1fr}.why-hero{padding:26px 22px}.why-teaser{padding:52px 22px}.why-reference-grid article{padding:18px}}
+
+/* Why 313 uses a full-width editorial canvas rather than the narrow document card. */
+.document-shell-wide{max-width:1280px;padding-inline:clamp(16px,4vw,48px)}
+.why-document{width:100%;padding:0;background:transparent;border:0;box-shadow:none}
+.why-document .why-page{max-width:1120px}
