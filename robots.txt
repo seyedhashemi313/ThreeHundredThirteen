@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seyedhashemi313.github.io/ThreeHundredThirteen/sitemap.xml
