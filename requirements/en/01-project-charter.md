@@ -32,7 +32,7 @@ The concept draws inspiration from the freedom, continuity and social possibilit
 
 The project title expresses Shia Islamic inspiration and hope associated with Imam al-Mahdi (may Allah hasten his reappearance). It is not a claim that the project reproduces the society of the Imam's era, predicts future events, identifies the actual 313 companions, or can determine who is spiritually worthy of that description.
 
-## 1.3 The problem 313 seeks to address
+## The problem 313 seeks to address
 
 Young people increasingly encounter digital worlds that can occupy substantial attention and shape what feels exciting, rewarding, socially valued or worth practising. Many popular experiences offer rich creativity and social connection; others place much of their dramatic emphasis on combat, domination, confrontation, status or individual accumulation. Games are diverse, their effects are not uniform, and this charter does not claim that exposure to violent content automatically causes violent behaviour. The concern is broader and more precise: **the design of a virtual world influences which behaviours it makes visible, meaningful, repeatable and rewarding.**
 
@@ -40,7 +40,7 @@ When a world gives far more attention to defeating opponents, displaying power o
 
 The challenge is therefore not simply to remove undesirable content or to tell young people to spend less time playing. It is to imagine digital experiences whose central activities and social structures make constructive aspirations engaging: worlds in which progress can mean becoming more capable, helping someone learn, caring for a household, creating something useful, solving a shared problem, maintaining a public resource or improving an institution.
 
-## 1.3.1 313 as one potential response
+## 313 as one potential response
 
 313 explores a persistent, multiplayer, life-like social simulation as **one potential response** to this challenge—not as a proven intervention, a substitute for education or family life, or a guaranteed method of changing behaviour. Its proposed world connects personal development with the wellbeing of others. Participants could discover learning centres, libraries, workshops, teachers, mentors, practical learning resources, professions, community services, public institutions and shared projects. These are not merely decorative locations: the specification should define what people can learn there, who can support them, how access remains fair, how resources connect to real community needs and how cooperation produces meaningful shared outcomes.
 
