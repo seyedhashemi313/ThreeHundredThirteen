@@ -75,3 +75,8 @@
 .home-page[dir="rtl"] .principle-grid>div{flex-direction:row}
 @media(max-width:900px){.journey-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.principle-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.reading-section{grid-template-columns:1fr}}
 @media(max-width:600px){.journey-grid{grid-template-columns:1fr}.blueprint-list article{grid-template-columns:38px 1fr;gap:12px}.blueprint-list article>b{display:none}.principle-grid{grid-template-columns:1fr}.reading-stats{grid-template-columns:repeat(2,1fr)}.status-section{padding-block:28px}.story-intro{padding-block:65px}.journey-section,.blueprint-section{padding-block:62px}}
+
+.language-section .language-card{position:relative;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:15px;min-height:88px;padding:17px 20px;overflow:hidden}
+.language-section .language-card .language-symbol{display:grid;place-items:center;flex:0 0 46px;height:46px;border-radius:14px;background:#f3ecdf;color:#986a2e;font:1.55rem Georgia,serif}
+.language-section .language-card strong{font:1.18rem var(--serif);color:var(--navy)}
+.language-section .language-card:hover .language-symbol{background:#e8d8ba}
