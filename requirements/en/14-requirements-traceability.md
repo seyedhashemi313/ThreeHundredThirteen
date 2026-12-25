@@ -44,7 +44,7 @@ The mapping uses stable requirement prefixes and system identifiers. If a requir
 
 ## 14.3 Coverage interpretation
 
-The current Chapter 03 inventory contains 163 distinct functional requirement identifiers across 22 requirement families. The table above maps every family to one or more catalogue systems. This is family-level traceability, not yet a complete per-requirement verification record.
+The current Chapter 03 inventory contains 163 distinct functional requirement identifiers across 23 requirement families. The table above maps every family to one or more catalogue systems. This is family-level traceability, not yet a complete per-requirement verification record.
 
 The catalogue deliberately includes systems that do not yet have a dedicated FR family, including:
 - **SYS-SAFE:** emergency response and safeguarding capabilities are currently distributed across FR-CARE, FR-HLT and FR-MOD. A later review must decide whether this distribution is sufficiently explicit or whether a dedicated emergency-response family is warranted.
