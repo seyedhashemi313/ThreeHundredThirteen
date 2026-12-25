@@ -66,7 +66,7 @@ If you are new to the project, begin with the [guided introduction](https://seye
 6. [Requirements traceability](requirements/en/14-requirements-traceability.md)
 7. [Team review and approval](requirements/en/15-team-review-and-approval.md)
 
-Supporting documentation covers architecture, system catalogues, governance, safety, research, real-world impact, roadmap and community participation. The website's requirements index provides the full chapter and supporting-document catalogue.
+Supporting documentation covers architecture, system catalogues, governance, safety, research, real-world impact, roadmap, community participation and the [visual language and illustration standard](design/visual-language.md). The website's requirements index provides the full chapter and supporting-document catalogue.
 
 ## Consultation and participation
 
