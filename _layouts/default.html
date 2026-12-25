@@ -50,13 +50,12 @@
 {% assign requirements_url = "/requirements/" | append: page.lang | append: "/index.html" %}
 {% assign why_url = "/why-313/" | append: page.lang | append: ".html" %}
 <header class="site-header">
-<a class="brand" href="{{ home_url | relative_url }}"><span class="brand-mark">313</span><span>Three Hundred Thirteen</span></a>
-<nav class="site-nav" aria-label="Main navigation">
+<div class="header-top"><a class="brand" href="{{ home_url | relative_url }}"><span class="brand-mark">313</span><span>Three Hundred Thirteen</span></a><button class="menu-toggle" type="button" aria-controls="siteMenu" aria-expanded="false" aria-label="Open navigation" data-open-label="Open navigation" data-close-label="Close navigation"><span class="menu-toggle-icon" aria-hidden="true">☰</span></button></div>
+<div class="site-menu" id="siteMenu"><nav class="site-nav" aria-label="Main navigation">
 <a href="{{ start_url | relative_url }}">{% if page.lang == "fa" %}راهنمای آغاز{% elsif page.lang == "ar" %}ابدأ من هنا{% elsif page.lang == "ur" %}یہاں سے آغاز{% else %}Start here{% endif %}</a>
 <a href="{{ why_url | relative_url }}">{% if page.lang == "fa" %}چرا ۳۱۳؟{% elsif page.lang == "ar" %}لماذا 313؟{% elsif page.lang == "ur" %}313 کیوں؟{% else %}Why 313?{% endif %}</a>
 <a href="{{ requirements_url | relative_url }}">{% if page.lang == "fa" %}نیازمندی‌ها{% elsif page.lang == "ar" %}المتطلبات{% elsif page.lang == "ur" %}تقاضے{% else %}Requirements{% endif %}</a>
-</nav>
-<div class="header-tools">
+</nav><div class="menu-divider" aria-hidden="true"></div><div class="header-tools">
 <label class="sr-only" for="languageSelect">Language</label>
 <select id="languageSelect" aria-label="Choose language">
 <option value="en" {% if page.lang == 'en' %}selected{% endif %}>English</option>
@@ -64,7 +63,8 @@
 <option value="ar" {% if page.lang == 'ar' %}selected{% endif %}>العربية</option>
 <option value="ur" {% if page.lang == 'ur' %}selected{% endif %}>اردو</option>
 </select>
-</div></header>
+</div></div>
+</header>
 <main class="document-shell{% if page.url contains '/why-313/' %} document-shell-wide{% endif %}">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ home_url | relative_url }}">313</a><span>›</span>{% if page.url contains '/start-here/' %}<span aria-current="page">{% if page.lang == "fa" %}راهنمای آغاز{% elsif page.lang == "ar" %}ابدأ من هنا{% elsif page.lang == "ur" %}یہاں سے آغاز{% else %}Start here{% endif %}</span>{% elsif page.url contains '/why-313/' %}<span aria-current="page">{% if page.lang == "fa" %}چرا ۳۱۳؟{% elsif page.lang == "ar" %}لماذا 313؟{% elsif page.lang == "ur" %}313 کیوں؟{% else %}Why 313?{% endif %}</span>{% else %}<a href="{{ start_url | relative_url }}">{% if page.lang == "fa" %}راهنمای آغاز{% elsif page.lang == "ar" %}ابدأ من هنا{% elsif page.lang == "ur" %}یہاں سے آغاز{% else %}Start here{% endif %}</a><span>›</span><a href="{{ requirements_url | relative_url }}">{% if page.lang == "fa" %}مستندات{% elsif page.lang == "ar" %}الوثائق{% elsif page.lang == "ur" %}دستاویزات{% else %}Documentation{% endif %}</a>{% endif %}</nav>
 {% if page.url contains '/why-313/' %}<div class="why-document">{{ content }}</div>{% else %}<article class="prose">{{ content }}</article>{% endif %}
