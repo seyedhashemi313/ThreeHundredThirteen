@@ -52,6 +52,24 @@ The Shia Islamic inspiration gives this direction a moral horizon: seeking knowl
 
 The intended bridge is from curiosity to capability, from capability to voluntary contribution, and from shared activity to stronger relationships and community resources. Whether a particular design achieves these outcomes must be evaluated through careful, consent-based research. The real world remains primary: the game must never replace family, education, worship, work, community institutions or professional support.
 
+
+## The intended game experience and spiritual aspiration
+
+313 is ultimately intended to be a **game: a lifelike, persistent, multiplayer virtual world**. The requirements and architecture in this repository describe the experience we hope to create—not an abstract social philosophy detached from a playable world. The intended world would let participants explore, learn, work, develop skills, build relationships, care for households, establish businesses and community institutions, and take part in a connected social simulation.
+
+Its deeper aspiration is to invite and encourage people towards Allah and the Ahlulbayt (peace be upon them), through knowledge, love, good character, justice, mercy, trustworthiness, service and responsibility. This spiritual direction must be expressed with humility. Playing the game cannot be presented as proof of faith or as a guarantee of spiritual improvement. The game must never score or rank faith, sincerity, worship, sin, taqwa or spiritual worth. Religious content and claims require traceable sources and qualified Shia scholarly review.
+
+## Learning from existing games
+
+Existing games can be useful reference points without becoming templates to copy or targets to condemn. For example, open-world roleplay experiences such as Grand Theft Auto (GTA) can prompt study of exploration, freedom of movement, persistent environments and player-created social situations. Multiplayer games such as PUBG can prompt study of shared experiences, teamwork, competition, coordination and social interaction. These observations do not imply endorsement of every theme, mechanic or activity in those games, nor a judgement about their players.
+
+313 seeks to put different activities and values at the centre: learning, meaningful work, family and community life, caregiving, creativity, enterprise, public services, cooperation, justice and service. The research question is what can be learned from existing digital experiences, what does not fit the purpose of 313, and what requirements would make this proposed world distinct.
+
+## Consultation and contribution
+
+The project welcomes additional requirements, criticism, lived experience and informed proposals from players, young people, parents and caregivers, educators, researchers, game and virtual-world designers, community organisations, accessibility and safeguarding specialists, and qualified Shia scholars (ulama). Contributors can help identify needs, missing systems, risks, ethical questions and design requirements. Consultation does not imply endorsement, and no participant is expected to represent an entire community. Religious questions must be referred to appropriately qualified scholars; the project team must not present its own design choices as religious rulings.
+
+
 ## 1.3 Vision
 
 A living, understandable and socially meaningful world in which people can develop their capabilities, discover different ways to contribute, cooperate across differences and build institutions that protect dignity, provide essential services and serve the common good.
